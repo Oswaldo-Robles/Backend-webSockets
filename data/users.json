@@ -2,33 +2,33 @@
   {
     "id": "user_1",
     "username": "mozo1",
-    "password": "$2b$10$rZ8qH9X7kZL5nYvW8YxXxO5K8wZ9nW5qL8nZ5wK9nZ5wK9nZ5wK9n",
+    "password": "$2b$10$pNrkqq7LJk7dlbO5NMCJp.zY4JjeREZqGn15lscx8B7sleb/.gAbS",
     "role": "mozo",
     "name": "Carlos Pérez",
-    "createdAt": "2024-11-01T10:00:00.000Z"
+    "createdAt": "2025-11-27T00:53:11.299Z"
   },
   {
     "id": "user_2",
     "username": "mozo2",
-    "password": "$2b$10$rZ8qH9X7kZL5nYvW8YxXxO5K8wZ9nW5qL8nZ5wK9nZ5wK9nZ5wK9n",
+    "password": "$2b$10$pNrkqq7LJk7dlbO5NMCJp.zY4JjeREZqGn15lscx8B7sleb/.gAbS",
     "role": "mozo",
     "name": "María López",
-    "createdAt": "2024-11-01T10:00:00.000Z"
+    "createdAt": "2025-11-27T00:53:11.301Z"
   },
   {
     "id": "user_3",
     "username": "cocinero1",
-    "password": "$2b$10$rZ8qH9X7kZL5nYvW8YxXxO5K8wZ9nW5qL8nZ5wK9nZ5wK9nZ5wK9n",
+    "password": "$2b$10$pNrkqq7LJk7dlbO5NMCJp.zY4JjeREZqGn15lscx8B7sleb/.gAbS",
     "role": "cocinero",
     "name": "Ana García",
-    "createdAt": "2024-11-01T10:00:00.000Z"
+    "createdAt": "2025-11-27T00:53:11.301Z"
   },
   {
     "id": "user_4",
     "username": "cocinero2",
-    "password": "$2b$10$rZ8qH9X7kZL5nYvW8YxXxO5K8wZ9nW5qL8nZ5wK9nZ5wK9nZ5wK9n",
+    "password": "$2b$10$pNrkqq7LJk7dlbO5NMCJp.zY4JjeREZqGn15lscx8B7sleb/.gAbS",
     "role": "cocinero",
     "name": "José Ramírez",
-    "createdAt": "2024-11-01T10:00:00.000Z"
+    "createdAt": "2025-11-27T00:53:11.301Z"
   }
 ]
