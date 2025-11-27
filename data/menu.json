@@ -1,0 +1,156 @@
+{
+  "categorias": [
+    {
+      "nombre": "Entradas",
+      "platos": [
+        {
+          "id": "plato_1",
+          "nombre": "Ensalada César",
+          "descripcion": "Lechuga romana, pollo, crutones y aderezo César",
+          "precio": 18.00
+        },
+        {
+          "id": "plato_2",
+          "nombre": "Tequeños",
+          "descripcion": "Palitos de masa rellenos de queso (6 unidades)",
+          "precio": 15.00
+        },
+        {
+          "id": "plato_3",
+          "nombre": "Alitas BBQ",
+          "descripcion": "Alitas de pollo bañadas en salsa BBQ (8 unidades)",
+          "precio": 22.00
+        },
+        {
+          "id": "plato_4",
+          "nombre": "Causa Limeña",
+          "descripcion": "Puré de papa amarilla con pollo y aguacate",
+          "precio": 16.00
+        },
+        {
+          "id": "plato_5",
+          "nombre": "Palta Rellena",
+          "descripcion": "Aguacate relleno de pollo y vegetales",
+          "precio": 14.00
+        }
+      ]
+    },
+    {
+      "nombre": "Platos Fuertes",
+      "platos": [
+        {
+          "id": "plato_6",
+          "nombre": "Hamburguesa Clásica",
+          "descripcion": "Carne de res, lechuga, tomate, queso y papas fritas",
+          "precio": 25.00
+        },
+        {
+          "id": "plato_7",
+          "nombre": "Lomo Saltado",
+          "descripcion": "Trozos de lomo salteados con cebolla, tomate y papas",
+          "precio": 32.00
+        },
+        {
+          "id": "plato_8",
+          "nombre": "Pollo a la Plancha",
+          "descripcion": "Pechuga de pollo con ensalada y arroz",
+          "precio": 28.00
+        },
+        {
+          "id": "plato_9",
+          "nombre": "Tallarines Rojos",
+          "descripcion": "Pasta con salsa de tomate casera y albahaca",
+          "precio": 20.00
+        },
+        {
+          "id": "plato_10",
+          "nombre": "Arroz Chaufa",
+          "descripcion": "Arroz frito estilo chino con pollo y vegetales",
+          "precio": 24.00
+        },
+        {
+          "id": "plato_11",
+          "nombre": "Pizza Margarita",
+          "descripcion": "Salsa de tomate, mozzarella y albahaca fresca",
+          "precio": 26.00
+        }
+      ]
+    },
+    {
+      "nombre": "Bebidas",
+      "platos": [
+        {
+          "id": "plato_12",
+          "nombre": "Refresco (Coca-Cola)",
+          "descripcion": "Bebida gaseosa 500ml",
+          "precio": 5.00
+        },
+        {
+          "id": "plato_13",
+          "nombre": "Limonada",
+          "descripcion": "Limonada natural con hierbabuena",
+          "precio": 7.00
+        },
+        {
+          "id": "plato_14",
+          "nombre": "Chicha Morada",
+          "descripcion": "Bebida tradicional peruana de maíz morado",
+          "precio": 6.00
+        },
+        {
+          "id": "plato_15",
+          "nombre": "Agua Mineral",
+          "descripcion": "Agua sin gas 500ml",
+          "precio": 3.00
+        },
+        {
+          "id": "plato_16",
+          "nombre": "Café",
+          "descripcion": "Café americano o espresso",
+          "precio": 5.00
+        }
+      ]
+    },
+    {
+      "nombre": "Postres",
+      "platos": [
+        {
+          "id": "plato_17",
+          "nombre": "Suspiro Limeño",
+          "descripcion": "Postre tradicional de dulce de leche y merengue",
+          "precio": 12.00
+        },
+        {
+          "id": "plato_18",
+          "nombre": "Brownie con Helado",
+          "descripcion": "Brownie de chocolate caliente con helado de vainilla",
+          "precio": 14.00
+        },
+        {
+          "id": "plato_19",
+          "nombre": "Cheesecake",
+          "descripcion": "Tarta de queso con frutos rojos",
+          "precio": 15.00
+        },
+        {
+          "id": "plato_20",
+          "nombre": "Tres Leches",
+          "descripcion": "Bizcocho bañado en tres tipos de leche",
+          "precio": 13.00
+        }
+      ]
+    }
+  ],
+  "mesas": [
+    "Mesa 1",
+    "Mesa 2",
+    "Mesa 3",
+    "Mesa 4",
+    "Mesa 5",
+    "Mesa 6",
+    "Mesa 7",
+    "Mesa 8",
+    "Mesa 9",
+    "Mesa 10"
+  ]
+}
